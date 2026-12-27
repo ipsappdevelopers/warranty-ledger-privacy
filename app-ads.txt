@@ -1,0 +1,3 @@
+# Replace YOUR_UNITY_PUBLISHER_ID with the publisher/organization ID
+# from Unity Dashboard > Monetization (app-ads.txt section).
+unity.com, YOUR_UNITY_PUBLISHER_ID, DIRECT, 96cabb5fbdde37a7
